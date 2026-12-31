@@ -31,17 +31,17 @@ class DefaultFirebaseOptions {
   /// Kredensial proyek Firebase untuk aplikasi Android
   /// (terhubung dengan konfigurasi `android/app/google-services.json`).
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDw77LcnSsYs276dlzxNmk7bDrzm_4Ud9s',
-    appId: '1:148711084682:android:3d595ae30ffb4d435a5373',
+    apiKey: '---',
+    appId: '---',
     messagingSenderId: '',
-    projectId: 'my-flutter-prroject',
+    projectId: '---',
   );
 
   /// Kredensial proyek Firebase untuk aplikasi iOS.
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyC0ssUukCUtcFUikcBrKPAC-CbaqfpKmaY',
-    appId: '1:148711084682:ios:70e2f662aa3f8b855a5373',
+    apiKey: '---',
+    appId: '---',
     messagingSenderId: '',
-    projectId: 'my-flutter-prroject',
+    projectId: '---',
   );
 }
